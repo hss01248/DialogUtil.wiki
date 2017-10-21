@@ -1,0 +1,1 @@
+-keep public class com.hss01248.dialog.* {*;}
