@@ -8,4 +8,9 @@ but in this case ,you should invoke the show() method in or after  onResume() of
 
 > set certainty activity
 
-`.setActivity(MainActivity.this)`
+if you invoke show() in below callback ,please use set the certainty activity
+
+* onCreate() or onStart() of activity 
+* onActivityResult() of a activity
+
+`.setActivity(this)`
