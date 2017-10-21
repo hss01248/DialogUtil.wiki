@@ -6,7 +6,7 @@ but in this case ,you should invoke the show() method in or after  onResume() of
 
 一般情况下无需指定activity,框架会自动获取顶层activity,但是注意,dialog的show方法应该在本activity的onResume()之中或者之后调用,否则dialog会在前一个activity显示.
 
-> set certainty activity
+#  set certainty activity
 
 if you invoke show() in below callback ,please use set the certainty activity
 
