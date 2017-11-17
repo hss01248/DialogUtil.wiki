@@ -18,8 +18,8 @@
     
         }
 
- /**
-     * for inputdialog,when click btn1,则传回输入值以便校验
+    /**
+     * for inputdialog,when click btn1,send the text for validate
      * @param input1
      * @param input2
      * @param editText1
