@@ -66,6 +66,17 @@ buildNormalInput( CharSequence title, CharSequence hint1, CharSequence hint2, Ch
 ```
 setInputSize(int sizeInSp)//text size 
 seInputColor(@ColorRes int colorRes)
+setInput2HideAsPassword(boolean input2HideAsPassword)//
 
 ```
+
+* callback for validate input in MyDialogListener:
+
+```
+public boolean onInputValid(CharSequence input1, CharSequence input2, EditText editText1,EditText editText2){
+        return true;
+    }
+```
+
+
 
