@@ -6,13 +6,12 @@ StyledDialog.init(this);
 `
 
 # registerActivityLifecycleCallbacks and get the activity obj reference 
-> maintain a weak reference of top activity by MyActyManager
 
-
-
-     registerActivityLifecycleCallbacks(new ActivityLifecycleCallbacks() {
+     private void registCallback() {
+        registerActivityLifecycleCallbacks(new ActivityLifecycleCallbacks() {
             @Override
             public void onActivityCreated(Activity activity, Bundle savedInstanceState) {
+                ActivityStackManager.getInstance().addActivity(activity);
 
             }
 
@@ -23,9 +22,6 @@ StyledDialog.init(this);
 
             @Override
             public void onActivityResumed(Activity activity) {
-            	//在这里保存顶层activity的引用(内部以软引用实现)
-                MyActyManager.getInstance().setCurrentActivity(activity);
-
             }
 
             @Override
@@ -45,6 +41,7 @@ StyledDialog.init(this);
 
             @Override
             public void onActivityDestroyed(Activity activity) {
-
+                ActivityStackManager.getInstance().removeActivity(activity);
             }
         });
+    }
