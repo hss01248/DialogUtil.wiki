@@ -143,7 +143,7 @@ then set a custom viewholder:
 .setCustomContentHolder(new CustomContentHolder(this))
 ```
 
-
+![customview_with_btn](https://github.com/hss01248/DialogUtil/blob/master/img0/customview_with_btn.jpg)
 
 
 ## show a complete custom view:
