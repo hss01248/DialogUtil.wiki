@@ -131,7 +131,23 @@ buildBottomSheetGv( CharSequence title, List datas, CharSequence bottomTxt,int c
 
 # custom view
 
- show a custom view:( the demo below contains a webview)
+## show a custom view with ios style buttons:
+
+with the start of : 
+```
+ StyledDialog.buildIosAlert(...)  or StyledDialog.buildIosAlertVertical( ...)
+```
+then set a custom viewholder:
+
+```
+.setCustomContentHolder(new CustomContentHolder(this))
+```
+
+
+
+
+## show a complete custom view:
+( the demo below contains a webview)
 
 ```
  ViewGroup customView = (ViewGroup) View.inflate(this,R.layout.customview,null);
