@@ -17,6 +17,18 @@
         public void onGetInput(CharSequence input1,CharSequence input2){
     
         }
+
+ /**
+     * for inputdialog,when click btn1,则传回输入值以便校验
+     * @param input1
+     * @param input2
+     * @param editText1
+     * @param editText2
+     * @return
+     */
+    public boolean onInputValid(CharSequence input1, CharSequence input2, EditText editText1,EditText editText2){
+        return true;
+    }
     
         /**
          * callback for MdSingleChoose
