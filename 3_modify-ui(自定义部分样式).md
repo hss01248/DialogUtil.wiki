@@ -81,4 +81,21 @@ public boolean onInputValid(CharSequence input1, CharSequence input2, EditText e
 ```
 
 
+* bottomsheet dialog with gridview:
 
+modify style:
+```
+
+.setBottomSheetStyle(BottomSheetStyle.newBuilder()
+                .bottomTxtColor(R.color.common_color_333333)
+                .txtColor(R.color.common_color_999999)
+                ...
+                .txtMarginTopDp(0).build())
+
+```
+
+modify behaviour:
+
+```
+.setHasBehaviour(false)
+```
