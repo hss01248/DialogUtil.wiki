@@ -13,6 +13,8 @@ mostly used in custom view dialog
 ```
 //default is true
 setHasShadow(boolean useTheShadowBg)
+ or:
+.setBgRes(R.drawable.leak_canary_icon)
 ```
 
 * disable the dimlayer(half transparent layer) behind
