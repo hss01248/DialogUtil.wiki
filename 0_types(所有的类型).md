@@ -43,7 +43,12 @@ buildMdAlert( CharSequence title, CharSequence msg, MyDialogListener listener)
 
  ![md_alert](https://github.com/hss01248/DialogUtil/blob/master/img0/md_alert.jpg)
 
+```
+buildMdInput(CharSequence title, CharSequence hint1, CharSequence hint2,
+                                          CharSequence firstTxt, CharSequence secondTxt, MyDialogListener listener)
+```
 
+ ![md_input](https://github.com/hss01248/DialogUtil/blob/master/img0/input_Android.jpg)
 
 ```
 buildMdSingleChoose( CharSequence title, int defaultChosen, CharSequence[] words, MyItemDialogListener listener)
