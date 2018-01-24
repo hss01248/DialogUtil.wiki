@@ -4,7 +4,8 @@
 ```
 //default is wrapcontent ,is full fill the screen ,it will automatically change to 0.8-0.9f.
 
-setWidthPercent(@FloatRange(from = 0f,to = 1.0f)float widthPercent)
+setForceWidthPercent(@FloatRange(from = 0f,to = 1.0f)float forceWidthPercent)
+setMaxWidthPercent(@FloatRange(from = 0f,to = 1.0f) float maxWidthPercent)
 setForceHeightPercent(@FloatRange(from = 0f,to = 1.0f) float forceheightPercent)
 setMaxHeightPercent(@FloatRange(from = 0f,to = 1.0f) float maxHeightPercent)
 ```
